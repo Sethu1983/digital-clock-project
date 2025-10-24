@@ -1,0 +1,35 @@
+/* Styling for the body */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #121212; /* Dark theme background */
+    font-family: 'Roboto', sans-serif;
+    color: #ffffff;
+}
+
+/* Clock container styling */
+.clock-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border: 2px solid #333333;
+    border-radius: 10px;
+    background-color: #1e1e1e;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Clock styling */
+#clock {
+    font-size: 4rem;
+    font-family: 'Digital-7';
+    src: url('fonts/Digital-7.woff2') format('woff2'),
+        url('fonts/Digital-7.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    color: #00ffcc; /* Neon greenish color */
+    text-shadow: 0 0 10px #00ffcc, 0 0 20px #00ffcc;
+}
